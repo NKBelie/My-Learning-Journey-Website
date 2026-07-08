@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 export default function HomePage() {
   return (
     <main className="flex-1 bg-slate-50">
-      <section className="bg-blue-700 py-20 text-white sm:py-24">
+      <section className="bg-violet-700 py-20 text-white sm:py-24">
         <Container>
           <div className="grid gap-10 lg:grid-cols-[1.2fr_0.8fr] lg:items-center">
             <div>
